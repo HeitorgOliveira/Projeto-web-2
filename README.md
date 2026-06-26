@@ -22,38 +22,7 @@ npm install
 npm start
 ```
 
-O servidor sobe em **http://localhost:3000**.
-
-> Para desenvolvimento com hot-reload:
-> ```bash
-> npm run dev
-> ```
-
-## Páginas
-
-| URL | Descrição |
-|-----|-----------|
-| `http://localhost:3000` | Loja (visão do comprador) |
-| `http://localhost:3000/admin.html` | Painel administrativo |
-
-## API REST
-
-| Método | Endpoint | Descrição |
-|--------|----------|-----------|
-| GET | `/api/pocoes` | Lista todas as poções |
-| GET | `/api/pocoes/:id` | Retorna uma poção pelo ID |
-| POST | `/api/pocoes` | Cadastra nova poção |
-| DELETE | `/api/pocoes/:id` | Remove uma poção |
-
-### Exemplo de corpo para POST `/api/pocoes`
-
-```json
-{
-  "nome": "Poção Blue Sky",
-  "descricao": "Essa poção provê um surto de inspiração por 24 horas.",
-  "imagem": "https://exemplo.com/pocao.png",
-  "preco": 300
-}
+O servidor roda em **http://localhost:3000**.
 ```
 
 ## Observações
