@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Administração - Poções e Soluções</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="admin-body">
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo-area">
+        <span class="logo-icon">⚗️</span>
+        <div>
+          <h1 class="site-title">Poções e Soluções</h1>
+          <p class="site-subtitle">Painel de Administração</p>
+        </div>
+      </div>
+      <nav>
+        <a href="index.html">← Ver Loja</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="admin-main container">
+
+    <!-- Formulário de cadastro -->
+    <section class="admin-section">
+      <h2 class="section-title">Cadastrar Nova Poção</h2>
+      <form id="form-pocao" class="admin-form">
+        <div class="form-group">
+          <label for="nome">Nome da Poção</label>
+          <input type="text" id="nome" name="nome" placeholder="Ex: Poção Blue Sky" required />
+        </div>
+        <div class="form-group">
+          <label for="descricao">Descrição</label>
+          <textarea id="descricao" name="descricao" rows="3" placeholder="Descreva os efeitos da poção..." required></textarea>
+        </div>
+        <div class="form-group">
+          <label for="imagem">URL da Imagem</label>
+          <input type="text" id="imagem" name="imagem" placeholder="https://... ou /imagens/pocao.png" required />
+        </div>
+        <div class="form-group">
+          <label for="preco">Preço (moedas)</label>
+          <input type="number" id="preco" name="preco" min="1" step="0.01" placeholder="Ex: 300" required />
+        </div>
+        <div id="form-feedback" class="form-feedback" style="display:none;"></div>
+        <button type="submit" class="btn btn-primary">Cadastrar Poção</button>
+      </form>
+    </section>
+
+    <!-- Lista de poções -->
+    <section class="admin-section">
+      <div class="admin-list-header">
+        <h2 class="section-title">Poções Cadastradas</h2>
+        <button id="btn-refresh" class="btn btn-secondary" onclick="carregarPocoes()">↺ Atualizar</button>
+      </div>
+      <div id="admin-loading" class="loading-msg">Carregando poções...</div>
+      <div id="admin-error" class="error-msg" style="display:none;"></div>
+      <div id="admin-pocoes-lista" class="admin-pocoes-lista"></div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-bottom">
+      <p>1867-2024 Poções e Soluções - Área Restrita</p>
+    </div>
+  </footer>
+
+  <script src="admin.js"></script>
+</body>
+</html>

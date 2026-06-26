@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Poções e Soluções</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo-area">
+        <span class="logo-icon">⚗️</span>
+        <div>
+          <h1 class="site-title">Poções e Soluções</h1>
+          <p class="site-subtitle">Beco da Última Saída — Est. 1867</p>
+        </div>
+      </div>
+      <nav>
+        <a href="#sobre">A Loja</a>
+        <a href="#historia">História</a>
+        <a href="#pocoes">Poções</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Sobre -->
+  <section id="sobre" class="section sobre">
+    <div class="container">
+      <h2 class="section-title">Bem-vindo à nossa loja</h2>
+      <div class="sobre-grid">
+        <div class="sobre-texto">
+          <p>
+            Localizada no coração do <em>Beco diagonal</em>, <strong>Poções e Soluções</strong>
+            é a mais renomada loja de artefatos mágicos da região. Sob a tutela da
+            habilidosa Annabelle Merigold, cada poção é preparada com ingredientes raros
+            e técnicas aperfeiçoadas ao longo de mais de 150 anos de tradição.
+          </p>
+          <p>
+            Nossa especialidade são poções de efeito garantido, do trivial ao extraordinário.
+            Seja para inspiração criativa, transformação física ou simplesmente um perfume
+            que durará semanas, temos a solução certa para você.
+          </p>
+          <p>
+            Atendemos bruxos, elfos, centauros e entidades diversas. Encomendas especiais
+            aceitas mediante consulta prévia com a Mestra Merigold.
+          </p>
+        </div>
+        <div class="sobre-imagem">
+          <img src="/imagens/annabelle.jpg" alt="Mestra Annabelle Merigold"
+               class="sobre-img-real"
+               onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+          <div class="imagem-placeholder sobre-img" style="display:none">
+            <span>🧙‍♀️</span>
+            <p>Mestra Annabelle Merigold</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- História -->
+  <section id="historia" class="section historia">
+    <div class="container">
+      <h2 class="section-title">Nossa História</h2>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-year">1867</div>
+          <div class="timeline-content">
+            <div class="timeline-foto">
+              <div class="imagem-placeholder small-img"><span>🏚️</span></div>
+            </div>
+            <div>
+              <h3>Fundação</h3>
+              <p>
+                Luna Merigold, bisavó de Annabelle, funda a loja em um pequeno
+                sobrado no Beco Diagonal. Com apenas três poções no cardápio e
+                rapidamente conquista a confiança dos bruxos locais.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-year">1912</div>
+          <div class="timeline-content">
+            <div class="timeline-foto">
+              <div class="imagem-placeholder small-img"><span>📜</span></div>
+            </div>
+            <div>
+              <h3>Reconhecimento</h3>
+              <p>
+                A Poção de Clareza Mental de Luna é premiada pela Grande Guilda dos
+                bruxos. A família Merigold passa a fornecer exclusivamente para
+                os bruxos mais renomados da época.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-year">1965</div>
+          <div class="timeline-content">
+            <div class="timeline-foto">
+              <div class="imagem-placeholder small-img"><span>🎸</span></div>
+            </div>
+            <div>
+              <h3>A Lenda da Blue Sky</h3>
+              <p>
+                A Poção Blue Sky chega às mãos de John Lennon. A inspiração resultante
+                deu origem a <em>Lucy in the Sky with Diamonds</em>.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-year">2024</div>
+          <div class="timeline-content">
+            <div class="timeline-foto">
+              <div class="imagem-placeholder small-img"><span>💻</span></div>
+            </div>
+            <div>
+              <h3>Era Digital</h3>
+              <p>
+                Annabelle Merigold, atual herdeira da tradição familiar, lança o site
+                oficial da loja para levar os produtos mágicos a clientes em todo o
+                reino.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Poções -->
+  <section id="pocoes" class="section pocoes">
+    <div class="container">
+      <h2 class="section-title">Nossas Poções</h2>
+      <p class="section-sub">Feitas à mão com os mais raros ingredientes de cada estação.</p>
+      <div id="loading" class="loading-msg">Conjurando o catálogo...</div>
+      <div id="error-msg" class="error-msg" style="display:none;"></div>
+      <div id="pocoes-grid" class="pocoes-grid"></div>
+    </div>
+  </section>
+
+  <!-- Rodape/ Contato -->
+  <footer id="contato" class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Poções e Soluções</h3>
+        <p>Beco Diagonal, Nro. 13<br />Londres, Reino Unido</p>
+      </div>
+      <div>
+        <h3>Horário de Atendimento</h3>
+        <p>Segunda a Sábado: Lua Nova até Lua Cheia<br />Domingos: Apenas para emergências mágicas</p>
+      </div>
+      <div>
+        <h3>Contato</h3>
+        <p>
+          merigold@pocoes-solucoes.mag<br />
+          +20 9-9876-5432<br />
+          Pombo-correio disponível<br />
+          <a href="admin.html" class="admin-link">Área administrativa</a>
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>1867-2024 Poções e Soluções. Todos os feitiços reservados.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
